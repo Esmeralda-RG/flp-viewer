@@ -68,7 +68,7 @@ export default function HelpDrawer({
             className="ml-auto p-1.5 rounded text-zinc-500 hover:text-zinc-200 hover:bg-white/10 transition-colors"
             aria-label="Cerrar ayuda"
           >
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 16 16">
+            <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 16 16">
               <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </button>
@@ -76,7 +76,7 @@ export default function HelpDrawer({
 
         <div className="px-3 py-2 bg-[#252526] border-b border-[#3c3c3c] shrink-0">
           <div className="flex items-center gap-2 bg-[#3c3c3c] rounded px-2.5 py-1.5">
-            <svg className="w-3.5 h-3.5 text-zinc-500 shrink-0" fill="none" viewBox="0 0 16 16">
+            <svg aria-hidden="true" className="w-3.5 h-3.5 text-zinc-500 shrink-0" fill="none" viewBox="0 0 16 16">
               <circle cx="6.5" cy="6.5" r="4" stroke="currentColor" strokeWidth="1.3" />
               <path d="M10 10l3 3" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
             </svg>
@@ -89,7 +89,7 @@ export default function HelpDrawer({
             />
             {query && (
               <button type="button" onClick={() => setQuery('')} className="text-zinc-500 hover:text-zinc-300">
-                <svg className="w-3 h-3" fill="none" viewBox="0 0 12 12">
+                <svg aria-hidden="true" className="w-3 h-3" fill="none" viewBox="0 0 12 12">
                   <path d="M2 2l8 8M10 2L2 10" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
                 </svg>
               </button>

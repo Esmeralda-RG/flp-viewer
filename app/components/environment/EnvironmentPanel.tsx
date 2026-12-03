@@ -44,7 +44,7 @@ export default function EnvironmentPanel({ frames, onEditInitEnv, expanded, onTo
               willChange: 'transform',
             }}
           >
-            <svg width={svgW} height={svgH} overflow="visible">
+            <svg width={svgW} height={svgH} overflow="visible" role="img" aria-label="Diagrama de ambientes y enlaces del entorno de ejecución">
               <defs>
                 <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
                   <path d="M0,0 L0,6 L8,3 z" fill="#4b5563" />

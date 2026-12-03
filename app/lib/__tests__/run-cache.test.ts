@@ -101,5 +101,8 @@ describe('run-cache', () => {
       const names = (await readdir(CACHE_ROOT)).filter((n) => !n.startsWith('build-'))
       return names.includes('new') && !names.includes('old')
     })
+    const names = (await readdir(CACHE_ROOT)).filter((n) => !n.startsWith('build-'))
+    expect(names).toContain('new')
+    expect(names).not.toContain('old')
   })
 })

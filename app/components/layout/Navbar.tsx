@@ -42,7 +42,7 @@ export default function Navbar({
           className="flex items-center gap-1 text-xs px-2.5 py-1 rounded text-zinc-300 hover:text-white hover:bg-white/10 transition-colors"
         >
           Ejemplos
-          <svg className="w-3 h-3 opacity-60" fill="none" viewBox="0 0 12 12">
+          <svg aria-hidden="true" className="w-3 h-3 opacity-60" fill="none" viewBox="0 0 12 12">
             <path d="M3 4.5l3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </button>
@@ -69,7 +69,7 @@ export default function Navbar({
         className="flex items-center gap-1.5 text-xs px-2.5 py-1 rounded text-zinc-300 hover:text-white hover:bg-white/10 transition-colors"
         title="Abrir generador BNF → EOPL"
       >
-        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
+        <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
           <path d="M8 2v8M5 5l3-3 3 3M3 11v2a1 1 0 001 1h8a1 1 0 001-1v-2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
         Gramática
@@ -80,7 +80,7 @@ export default function Navbar({
         className="flex items-center gap-1.5 text-xs px-2.5 py-1 rounded text-zinc-300 hover:text-white hover:bg-white/10 transition-colors"
         title="Descargar código fuente"
       >
-        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
+        <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
           <path d="M8 2v8M5 11l3 3 3-3M3 13v1a1 1 0 001 1h8a1 1 0 001-1v-1" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
         Descargar
@@ -95,7 +95,7 @@ export default function Navbar({
             : 'text-zinc-400 hover:text-white hover:bg-white/10'
         }`}
       >
-        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
+        <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
           <path d="M3 4h10M3 8h6M3 12h8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           <path d="M11 10l3 2-3 2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
@@ -109,7 +109,7 @@ export default function Navbar({
         className="flex items-center gap-1.5 text-xs px-2.5 py-1 rounded text-zinc-400 hover:text-white hover:bg-white/10 transition-colors"
         title="Ayuda"
       >
-        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
+        <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 16 16">
           <circle cx="8" cy="8" r="6.5" stroke="currentColor" strokeWidth="1.3" />
           <path d="M6.5 6.2C6.5 5.3 7.1 4.7 8 4.7s1.5.6 1.5 1.5c0 .8-.5 1.2-1 1.5C8 8 7.8 8.3 7.8 8.9" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
           <circle cx="8" cy="11" r=".7" fill="currentColor" />

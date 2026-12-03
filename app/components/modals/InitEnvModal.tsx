@@ -47,7 +47,7 @@ export default function InitEnvModal({ bindings: initial, onClose, onApply }: Re
           <span className="text-sm font-semibold text-zinc-200">Ambiente Inicial</span>
           <span className="text-xs text-zinc-500">Variables disponibles al iniciar el intérprete</span>
           <button onClick={onClose} className="ml-auto text-zinc-500 hover:text-white p-1 rounded hover:bg-white/10 transition-colors">
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 16 16">
+            <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 16 16">
               <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </button>
@@ -91,7 +91,7 @@ export default function InitEnvModal({ bindings: initial, onClose, onApply }: Re
                       onClick={() => removeRow(row.id)}
                       className="text-zinc-400 hover:text-red-400 transition-colors"
                     >
-                      <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 14 14">
+                      <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 14 14">
                         <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
                       </svg>
                     </button>
@@ -107,7 +107,7 @@ export default function InitEnvModal({ bindings: initial, onClose, onApply }: Re
             onClick={addRow}
             className="flex items-center gap-1.5 text-xs text-zinc-500 hover:text-zinc-200 px-2 py-1 rounded hover:bg-white/5 transition-colors"
           >
-            <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 14 14">
+            <svg aria-hidden="true" className="w-3.5 h-3.5" fill="none" viewBox="0 0 14 14">
               <path d="M7 1v12M1 7h12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
             Agregar variable

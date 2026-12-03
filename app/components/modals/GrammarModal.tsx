@@ -109,7 +109,7 @@ export default function GrammarModal({ onClose, onGenerate }: Readonly<GrammarMo
             className="ml-auto text-zinc-400 hover:text-white transition-colors p-1 rounded hover:bg-white/10"
             aria-label="Cerrar"
           >
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 16 16">
+            <svg aria-hidden="true" className="w-4 h-4" fill="none" viewBox="0 0 16 16">
               <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
           </button>
